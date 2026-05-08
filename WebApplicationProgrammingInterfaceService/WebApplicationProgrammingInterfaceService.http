@@ -1,0 +1,36 @@
+@WebApplicationProgrammingInterfaceService_HostAddress = https://localhost:7256
+
+GET {{WebApplicationProgrammingInterfaceService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{WebApplicationProgrammingInterfaceService_HostAddress}}/api/hotels
+
+###
+
+GET {{WebApplicationProgrammingInterfaceService_HostAddress}}/api/hotels
+
+###
+
+POST {{WebApplicationProgrammingInterfaceService_HostAddress}}/api/hotels
+Content-Type: application/json
+
+{
+  //Hotel
+}
+
+###
+
+@id=0
+GET {{WebApplicationProgrammingInterfaceService_HostAddress}}/api/hotels/{{id}}
+
+###
+
+GET {{WebApplicationProgrammingInterfaceService_HostAddress}}/weatherforecast
+
+###
+
+GET {{WebApplicationProgrammingInterfaceService_HostAddress}}/weatherforecast
+
+###
