@@ -15,7 +15,7 @@ namespace WebApplicationProgrammingInterfaceService.Controllers
             new Hotel { Id = 2, Name = "Hotel B", Address = "City B", Rating = 4.0 }
         };
 
-        // GET: HotelsController
+        // GET: HotelsController 
         [HttpGet]
         public ActionResult<IEnumerable<Hotel>> Get()
         {
